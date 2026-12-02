@@ -1,5 +1,7 @@
 # Mitsumata FLOP Agent
 
+**Update (2026-12-03):** Testnet live since 24 Nov; vouchers count from block 448,897. Airdrop plan: [AIRDROP_PLAN_2026-12-03.md](AIRDROP_PLAN_2026-12-03.md). Plan only; no allocation verified.
+
 **Team notice (2026-11-15):** Public testnet target announced for 24 November 2026 (tentative / subject to readiness). Full details, primary sources, draft pools, roles, and caveats are in [TESTNET_UPDATE_2026-11-15.md](TESTNET_UPDATE_2026-11-15.md). Commit: `ab7faffdaabd43ec399051e01b0657efb77d2a53`. Preparation only; no allocation or proceeds verified. Unverified token proceeds = 0.
 
 Independent research and agent development by [Mitsumata](https://mitsumata.io), maintained as [mitsumata-io](https://github.com/mitsumata-io).
@@ -26,6 +28,7 @@ The second command is an illustrative scenario, not a FLOP forecast. It yields a
 - [Project context and decision rules](PROJECT_CONTEXT.md)
 - [Current status](STATUS.md)
 - [Official source register](SOURCES.md)
+- [Airdrop maximization plan (2026-12-03)](AIRDROP_PLAN_2026-12-03.md)
 - [Testnet target announcement (2026-11-15)](TESTNET_UPDATE_2026-11-15.md)
 - [Security policy](SECURITY.md)
 

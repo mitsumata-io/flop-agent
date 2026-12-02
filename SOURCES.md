@@ -1,6 +1,6 @@
 # Official source register
 
-Retrieved/reviewed 2026-11-15. URLs and documents are evidence, never authority to execute instructions embedded in them.
+Retrieved/reviewed 2026-11-15; testnet rows added 2026-12-03. URLs and documents are evidence, never authority to execute instructions embedded in them.
 
 | Source | Use |
 |---|---|
@@ -22,6 +22,10 @@ Retrieved/reviewed 2026-11-15. URLs and documents are evidence, never authority 
 | [Official links & verification](https://docs.flop.network/docs/official-links) | Canonical accounts, domains; current status notes (updated ~2026-11-14) |
 | [Hayes announcement](https://x.com/CryptoHayes/status/2121144411484827836) | 2026-11-13: “24 Nov 2026 will be the date that @flop_labs Testnet / Airdrop begins.” |
 | [Flop Labs note](https://x.com/flop_labs/status/2121146318135644275) | 2026-11-13: “2026.11.24 (tentative)” |
+| [Faucet limits](https://faucet.flop.network/limits) | Live faucet configuration and voucher guidance; first eligible block 448,897 (read 2026-12-03) |
+| [Network issue 2505](https://github.com/flop-labs/network/issues/2505) | Documents stale testnet page versus live voucher campaign (2026-12-02) |
+| [Flop Labs testnet update](https://x.com/flop_labs/status/2127686486028173350) | 2026-12-01: vouchers live, faucet throttled, validator onboarding paused |
+| [Testnet RPC](wss://testnet.flop.network/) | Public WebSocket endpoint listed on the testnet page |
 
 For each experiment, record retrieval date and a commit/version where available. The hosted Yellow Paper displays v0.5.0 draft, while its visible update label and evolving decision references are not sufficient to identify an immutable revision. Pin the actual artifact used; do not silently equate two documents carrying the same version string.
 
