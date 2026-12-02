@@ -20,6 +20,6 @@ Updated 2026-12-03.
 | Project testnet activity | None performed; plan in AIRDROP_PLAN_2026-12-03.md |
 | FLOP Mainnet / TGE | No current date verified (earlier Q1 2027 / early-February estimates treated as historical in FAQ) |
 
-The research tool is not a deployed FLOP agent. Local tests, repository files, and public identity records do not constitute protocol conformance or an airdrop entitlement. Testnet target is provisional and subject to readiness criteria (published genesis, chain spec, bootnodes, RPC, supported release, admission policy). Unverified allocations default to zero.
+The research tool is not a deployed FLOP agent. Local tests, repository files, and public identity records do not constitute protocol conformance or an airdrop entitlement. Testnet is live, but scoring rules, thresholds and the voucher-to-allocation formula remain unpublished drafts. Unverified allocations default to zero.
 
 Current actions and evidence live in PARTICIPATION.md and CONTRIBUTIONS.md. Keep unknowns explicit. Do not run archived tokenomics models as current investment guidance. See AIRDROP_PLAN_2026-12-03.md for the current plan and TESTNET_UPDATE_2026-11-15.md for the earlier announcement.
